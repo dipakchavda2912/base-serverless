@@ -1,0 +1,19 @@
+{
+  "name": "serverless-nodejs-ts-oop-yml-skeleton",
+  "version": "0.1.0",
+  "private": true,
+  "license": "MIT",
+  "scripts": {
+    "dev": "serverless offline",
+    "deploy": "serverless deploy",
+    "remove": "serverless remove",
+    "package": "serverless package"
+  },
+  "devDependencies": {
+    "serverless": "^3",
+    "serverless-esbuild": "^1",
+    "serverless-offline": "^13",
+    "typescript": "^5",
+    "@types/aws-lambda": "^8"
+  }
+}
